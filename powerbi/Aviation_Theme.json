@@ -1,0 +1,27 @@
+{
+  "name": "Aviation Executive Dark Navy & Sky",
+  "dataColors": [
+    "#0F4C81",
+    "#00A8E8",
+    "#E63946",
+    "#F4A261",
+    "#2A9D8F",
+    "#6C757D",
+    "#264653",
+    "#E9C46A"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#1E293B",
+  "tableAccent": "#0F4C81",
+  "good": "#2A9D8F",
+  "neutral": "#F4A261",
+  "bad": "#E63946",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+airline_code,airline_short,delayed_15_flights,late_aircraft_hrs,airline_hrs,nas_hrs,weather_hrs,security_hrs
+WN,Southwest Airlines,236626.0,105226.0,63856.2,27820.0,9089.5,198.1
+AA,American Airlines,130279.0,47221.7,45899.9,29342.7,7790.3,269.3
+DL,Delta Airlines,118023.0,35602.1,45126.2,29656.4,10048.4,65.2
+EV,Atlantic Southeast Airlines,109184.0,43816.3,39399.6,28131.6,2821.9,0.0
+OO,Skywest Airlines,107795.0,47811.4,34061.7,22232.9,4172.1,164.9
+UA,United Airlines,104722.0,45412.9,36905.2,25172.9,5417.4,21.8
+MQ,American Eagle Airlines,60547.0,23617.9,17583.9,15512.9,6705.1,117.5
+B6,JetBlue Airways,59175.0,23624.9,17900.9,16524.3,1929.5,190.3
+US,US Airways,36549.0,8717.7,10605.4,10032.7,1176.0,102.7
+NK,Spirit Airlines,34221.0,11687.0,7851.9,15690.4,734.8,85.8
+F9,Frontier Airlines,23570.0,10567.3,5782.5,9687.2,360.3,0.0
+AS,Alaska Airlines,22352.0,6356.9,5790.4,5024.6,647.2,97.1
+VX,Virgin America,11778.0,4258.5,2178.5,3996.8,587.7,30.4
+HA,Hawaiian Airlines,8618.0,2111.7,3273.7,104.0,190.5,6.7

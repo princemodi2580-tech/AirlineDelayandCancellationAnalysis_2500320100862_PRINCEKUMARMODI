@@ -1,0 +1,308 @@
+dot_id,iata_code,dot_description,AIRPORT,CITY,STATE,match_score
+10135,ABE,"Allentown/Bethlehem/Easton, PA: Lehigh Valley International",Lehigh Valley International Airport,Allentown,PA,0.7951807228915663
+10136,ABI,"Abilene, TX: Abilene Regional",Abilene Regional Airport,Abilene,TX,1.0
+10140,ABQ,"Albuquerque, NM: Albuquerque International Sunport",Albuquerque International Sunport,Albuquerque,NM,1.0
+10141,ABR,"Aberdeen, SD: Aberdeen Regional",Aberdeen Regional Airport,Aberdeen,SD,1.0
+10146,ABY,"Albany, GA: Southwest Georgia Regional",Southwest Georgia Regional Airport,Albany,GA,1.0
+10154,ACK,"Nantucket, MA: Nantucket Memorial",Nantucket Memorial Airport,Nantucket,MA,1.0
+10155,ACT,"Waco, TX: Waco Regional",Waco Regional Airport,Waco,TX,1.0
+10157,ACV,"Arcata/Eureka, CA: Arcata",Arcata Airport,Arcata/Eureka,CA,1.0
+10158,ACY,"Atlantic City, NJ: Atlantic City International",Atlantic City International Airport,Atlantic City,NJ,1.0
+10165,ADK,"Adak Island, AK: Adak",Adak Airport,Adak,AK,0.8
+10170,ADQ,"Kodiak, AK: Kodiak Airport",Kodiak Airport,Kodiak,AK,1.0
+10185,AEX,"Alexandria, LA: Alexandria International",Alexandria International Airport,Alexandria,LA,1.0
+10208,AGS,"Augusta, GA: Augusta Regional at Bush Field",Augusta Regional Airport (Bush Field),Augusta,GA,0.8923076923076924
+10257,ALB,"Albany, NY: Albany International",Albany International Airport,Albany,NY,1.0
+10268,ALO,"Waterloo, IA: Waterloo Regional",Waterloo Regional Airport,Waterloo,IA,1.0
+10279,AMA,"Amarillo, TX: Rick Husband Amarillo International",Rick Husband Amarillo International Airport,Amarillo,TX,1.0
+10299,ANC,"Anchorage, AK: Ted Stevens Anchorage International",Ted Stevens Anchorage International Airport,Anchorage,AK,1.0
+10333,APN,"Alpena, MI: Alpena County Regional",Alpena County Regional Airport,Alpena,MI,1.0
+10372,ASE,"Aspen, CO: Aspen Pitkin County Sardy Field",Aspen-Pitkin County Airport,Aspen,CO,0.9090909090909091
+10397,ATL,"Atlanta, GA: Hartsfield-Jackson Atlanta International",Hartsfield-Jackson Atlanta International Airport,Atlanta,GA,1.0
+10408,ATW,"Appleton, WI: Outagamie County Regional",Appleton International Airport,Appleton,WI,0.5901639344262295
+10423,AUS,"Austin, TX: Austin - Bergstrom International",Austin-Bergstrom International Airport,Austin,TX,0.9705882352941176
+10431,AVL,"Asheville, NC: Asheville Regional",Asheville Regional Airport,Asheville,NC,1.0
+10434,AVP,"Scranton/Wilkes-Barre, PA: Wilkes Barre Scranton International",Wilkes-Barre/Scranton International Airport,Wilkes-Barre/Scranton,PA,0.8301886792452831
+10469,AZO,"Kalamazoo, MI: Kalamazoo/Battle Creek International",Kalamazoo/Battle Creek International Airport,Kalamazoo,MI,1.0
+10529,BDL,"Hartford, CT: Bradley International",Bradley International Airport,Windsor Locks,CT,0.7017543859649122
+10551,BET,"Bethel, AK: Bethel Airport",Bethel Airport,Bethel,AK,1.0
+10561,BFL,"Bakersfield, CA: Meadows Field",Meadows Field,Bakersfield,CA,1.0
+10577,BGM,"Binghamton, NY: Greater Binghamton/Edwin A. Link Field",Greater Binghamton Airport,Binghamton,NY,0.8292682926829268
+10581,BGR,"Bangor, ME: Bangor International",Bangor International Airport,Bangor,ME,1.0
+10599,BHM,"Birmingham, AL: Birmingham-Shuttlesworth International",Birmingham-Shuttlesworth International Airport,Birmingham,AL,1.0
+10620,BIL,"Billings, MT: Billings Logan International",Billings Logan International Airport,Billings,MT,1.0
+10627,BIS,"Bismarck/Mandan, ND: Bismarck Municipal",Bismarck Municipal Airport,Bismarck,ND,0.9014084507042254
+10631,BJI,"Bemidji, MN: Bemidji Regional",Bemidji Regional Airport,Bemidji,MN,1.0
+10666,BLI,"Bellingham, WA: Bellingham International",Bellingham International Airport,Bellingham,WA,1.0
+10685,BMI,"Bloomington/Normal, IL: Central Illinois Regional",Central Illinois Regional Airport at Bloomington-Normal,Bloomington,IL,0.7115384615384616
+10693,BNA,"Nashville, TN: Nashville International",Nashville International Airport,Nashville,TN,1.0
+10713,BOI,"Boise, ID: Boise Air Terminal",Boise Airport (Boise Air Terminal),Boise,ID,0.8656716417910447
+10721,BOS,"Boston, MA: Logan International",Gen. Edward Lawrence Logan International Airport,Boston,MA,0.676923076923077
+10728,BPT,"Beaumont/Port Arthur, TX: Jack Brooks Regional",Jack Brooks Regional Airport (Southeast Texas Regional),Beaumont/Port Arthur,TX,0.780952380952381
+10731,BQK,"Brunswick, GA: Brunswick Golden Isles",Brunswick Golden Isles Airport,Brunswick,GA,1.0
+10732,BQN,"Aguadilla, PR: Rafael Hernandez",Rafael Hernández Airport,Aguadilla,PR,0.967741935483871
+10739,BRD,"Brainerd, MN: Brainerd Lakes Regional",Brainerd Lakes Regional Airport,Brainerd,MN,1.0
+10747,BRO,"Brownsville, TX: Brownsville South Padre Island International",Brownsville/South Padre Island International Airport,Brownsville,TX,1.0
+10754,BRW,"Barrow, AK: Wiley Post/Will Rogers Memorial",Wiley Post-Will Rogers Memorial Airport,Barrow,AK,1.0
+10779,BTM,"Butte, MT: Bert Mooney",Bert Mooney Airport,Butte,MT,1.0
+10781,BTR,"Baton Rouge, LA: Baton Rouge Metropolitan/Ryan Field",Baton Rouge Metropolitan Airport,Baton Rouge,LA,0.9425287356321839
+10785,BTV,"Burlington, VT: Burlington International",Burlington International Airport,Burlington,VT,1.0
+10792,BUF,"Buffalo, NY: Buffalo Niagara International",Buffalo Niagara International Airport,Buffalo,NY,1.0
+10800,BUR,"Burbank, CA: Bob Hope",Bob Hope Airport (Hollywood Burbank Airport),Burbank,CA,0.65625
+10821,BWI,"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",Baltimore-Washington International Airport,Baltimore,MD,0.8163265306122449
+10849,BZN,"Bozeman, MT: Bozeman Yellowstone International",Bozeman Yellowstone International Airport (Gallatin Field Airport),Bozeman,MT,0.8409090909090909
+10868,CAE,"Columbia, SC: Columbia Metropolitan",Columbia Metropolitan Airport,Columbia,SC,1.0
+10874,CAK,"Akron, OH: Akron-Canton Regional",Akron-Canton Regional Airport,Akron,OH,1.0
+10918,SLC,"Cedar City, UT: Cedar City Regional",Salt Lake City International Airport,Salt Lake City,UT,0.5507246376811594
+10926,CDV,"Cordova, AK: Merle K Mudhole Smith",Merle K. (Mudhole) Smith Airport,Cordova,AK,0.9577464788732394
+10980,CHA,"Chattanooga, TN: Lovell Field",Chattanooga Metropolitan Airport (Lovell Field),Chattanooga,TN,0.6133333333333333
+10990,CHO,"Charlottesville, VA: Charlottesville Albemarle",Charlottesville-Albemarle Airport,Charlottesville,VA,1.0
+10994,CHS,"Charleston, SC: Charleston AFB/International",Charleston International Airport/Charleston AFB,Charleston,SC,0.7560975609756098
+11003,CID,"Cedar Rapids/Iowa City, IA: The Eastern Iowa",The Eastern Iowa Airport,Cedar Rapids,IA,0.8717948717948718
+11013,CIU,"Sault Ste. Marie, MI: Chippewa County International",Chippewa County International Airport,Sault Ste. Marie,MI,1.0
+11042,CLE,"Cleveland, OH: Cleveland-Hopkins International",Cleveland Hopkins International Airport,Cleveland,OH,1.0
+11049,CLL,"College Station/Bryan, TX: Easterwood Field",Easterwood Airport,College Station,TX,0.9117647058823529
+11057,CLT,"Charlotte, NC: Charlotte Douglas International",Charlotte Douglas International Airport,Charlotte,NC,1.0
+11066,CMH,"Columbus, OH: Port Columbus International",Port Columbus International Airport,Columbus,OH,1.0
+11067,CMI,"Champaign/Urbana, IL: University of Illinois/Willard",University of Illinois - Willard Airport,Champaign/Urbana,IL,0.9811320754716981
+11076,CMX,"Hancock/Houghton, MI: Houghton County Memorial",Houghton County Memorial Airport,Hancock,MI,0.891566265060241
+11097,COD,"Cody, WY: Yellowstone Regional",Yellowstone Regional Airport,Cody,WY,1.0
+11109,COS,"Colorado Springs, CO: City of Colorado Springs Municipal",City of Colorado Springs Municipal Airport,Colorado Springs,CO,1.0
+11111,COU,"Columbia, MO: Columbia Regional",Columbia Regional Airport,Columbia,MO,1.0
+11122,CPR,"Casper, WY: Casper/Natrona County International",Natrona County International Airport,Casper,WY,0.8985507246376812
+11140,CRP,"Corpus Christi, TX: Corpus Christi International",Corpus Christi International Airport,Corpus Christi,TX,1.0
+11146,CRW,"Charleston/Dunbar, WV: Yeager",Yeager Airport,Charleston,WV,0.8627450980392157
+11150,CSG,"Columbus, GA: Columbus Airport",Columbus Metropolitan Airport,Columbus,GA,0.7719298245614035
+11193,CVG,"Cincinnati, OH: Cincinnati/Northern Kentucky International",Cincinnati/Northern Kentucky International Airport,Covington,KY,0.845360824742268
+11203,CWA,"Mosinee, WI: Central Wisconsin",Central Wisconsin Airport,Mosinee,WI,1.0
+11252,DAB,"Daytona Beach, FL: Daytona Beach International",Daytona Beach International Airport,Daytona Beach,FL,1.0
+11259,DAL,"Dallas, TX: Dallas Love Field",Dallas Love Field,Dallas,TX,1.0
+11267,DAY,"Dayton, OH: James M Cox/Dayton International",James M. Cox Dayton International Airport,Dayton,OH,0.9859154929577465
+11274,DBQ,"Dubuque, IA: Dubuque Regional",Dubuque Regional Airport,Dubuque,IA,1.0
+11278,DCA,"Washington, DC: Ronald Reagan Washington National",Ronald Reagan Washington National Airport,Arlington,VA,0.9072164948453608
+11292,DEN,"Denver, CO: Denver International",Denver International Airport,Denver,CO,1.0
+11298,DFW,"Dallas/Fort Worth, TX: Dallas/Fort Worth International",Dallas/Fort Worth International Airport,Dallas-Fort Worth,TX,1.0
+11308,DHN,"Dothan, AL: Dothan Regional",Dothan Regional Airport,Dothan,AL,1.0
+11315,DIK,"Dickinson, ND: Dickinson - Theodore Roosevelt Regional",Dickinson Theodore Roosevelt Regional Airport,Dickinson,ND,0.9791666666666666
+11337,DLH,"Duluth, MN: Duluth International",Duluth International Airport,Duluth,MN,1.0
+11413,DRO,"Durango, CO: Durango La Plata County",Durango-La Plata County Airport,Durango,CO,1.0
+11423,DSM,"Des Moines, IA: Des Moines International",Des Moines International Airport,Des Moines,IA,1.0
+11433,DTW,"Detroit, MI: Detroit Metro Wayne County",Detroit Metropolitan Airport,Detroit,MI,0.7777777777777778
+11447,DVL,"Devils Lake, ND: Devils Lake Regional",Devils Lake Regional Airport,Devils Lake,ND,1.0
+11471,EAU,"Eau Claire, WI: Chippewa Valley Regional",Chippewa Valley Regional Airport,Eau Claire,WI,1.0
+11481,ECP,"Panama City, FL: Northwest Florida Beaches International",Northwest Florida Beaches International Airport,Panama City,FL,1.0
+11503,EGE,"Eagle, CO: Eagle County Regional",Eagle County Regional Airport,Eagle,CO,1.0
+11525,EKO,"Elko, NV: Elko Regional",Elko Regional Airport,Elko,NV,1.0
+11537,ELM,"Elmira/Corning, NY: Elmira/Corning Regional",Elmira/Corning Regional Airport,Elmira,NY,0.8823529411764706
+11540,ELP,"El Paso, TX: El Paso International",El Paso International Airport,El Paso,TX,1.0
+11577,ERI,"Erie, PA: Erie International/Tom Ridge Field",Erie International Airport,Erie,PA,0.7916666666666666
+11587,ESC,"Escanaba, MI: Delta County",Delta County Airport,Escanaba,MI,1.0
+11603,EUG,"Eugene, OR: Mahlon Sweet Field",Eugene Airport (Mahlon Sweet Field),Eugene,OR,0.8135593220338984
+11612,EVV,"Evansville, IN: Evansville Regional",Evansville Regional Airport,Evansville,IN,1.0
+11617,EWN,"New Bern/Morehead/Beaufort, NC: Coastal Carolina Regional",Coastal Carolina Regional Airport (Craven County Regional),New Bern,NC,0.6355140186915887
+11618,EWR,"Newark, NJ: Newark Liberty International",Newark Liberty International Airport,Newark,NJ,1.0
+11624,EYW,"Key West, FL: Key West International",Key West International Airport,Key West,FL,1.0
+11630,FAI,"Fairbanks, AK: Fairbanks International",Fairbanks International Airport,Fairbanks,AK,1.0
+11637,FAR,"Fargo, ND: Hector International",Hector International Airport,Fargo,ND,1.0
+11638,FAT,"Fresno, CA: Fresno Yosemite International",Fresno Yosemite International Airport,Fresno,CA,1.0
+11641,FAY,"Fayetteville, NC: Fayetteville Regional/Grannis Field",Fayetteville Regional Airport,Fayetteville,NC,0.8947368421052632
+11648,FCA,"Kalispell, MT: Glacier Park International",Glacier Park International Airport,Kalispell,MT,1.0
+11695,FLG,"Flagstaff, AZ: Flagstaff Pulliam",Flagstaff Pulliam Airport,Flagstaff,AZ,1.0
+11697,FLL,"Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",Fort Lauderdale-Hollywood International Airport,Ft. Lauderdale,FL,0.9702970297029703
+11721,FNT,"Flint, MI: Bishop International",Bishop International Airport,Flint,MI,1.0
+11775,FSD,"Sioux Falls, SD: Joe Foss Field",Sioux Falls Regional Airport,Sioux Falls,SD,0.7368421052631579
+11778,FSM,"Fort Smith, AR: Fort Smith Regional",Fort Smith Regional Airport,Fort Smith,AR,1.0
+11823,FWA,"Fort Wayne, IN: Fort Wayne International",Fort Wayne International Airport,Fort Wayne,IN,1.0
+11865,GCC,"Gillette, WY: Gillette Campbell County",Gillette-Campbell County Airport,Gillette,WY,1.0
+11867,GCK,"Garden City, KS: Garden City Regional",Garden City Regional Airport,Garden City,KS,1.0
+11884,GEG,"Spokane, WA: Spokane International",Spokane International Airport,Spokane,WA,1.0
+11898,GFK,"Grand Forks, ND: Grand Forks International",Grand Forks International Airport,Grand Forks,ND,1.0
+11905,GGG,"Longview, TX: East Texas Regional",East Texas Regional Airport,Longview,TX,1.0
+11921,GJT,"Grand Junction, CO: Grand Junction Regional",Grand Junction Regional Airport (Walker Field),Grand Junction,CO,0.8735632183908046
+11953,GNV,"Gainesville, FL: Gainesville Regional",Gainesville Regional Airport,Gainesville,FL,1.0
+11973,GPT,"Gulfport/Biloxi, MS: Gulfport-Biloxi International",Gulfport-Biloxi International Airport,Gulfport-Biloxi,MS,1.0
+11977,GRB,"Green Bay, WI: Austin Straubel International",Green Bay-Austin Straubel International Airport,Green Bay,WI,0.875
+11980,GRI,"Grand Island, NE: Central Nebraska Regional",Central Nebraska Regional Airport,Grand Island,NE,1.0
+11982,GRK,"Killeen, TX: Robert Gray AAF",Killeen-Fort Hood Regional Airport,Killeen,TX,0.5806451612903226
+11986,GRR,"Grand Rapids, MI: Gerald R. Ford International",Gerald R. Ford International Airport,Grand Rapids,MI,1.0
+11995,GSO,"Greensboro/High Point, NC: Piedmont Triad International",Piedmont Triad International Airport,Greensboro,NC,0.8641975308641975
+11996,GSP,"Greer, SC: Greenville-Spartanburg International",Greenville-Spartanburg International Airport,Greer,SC,1.0
+12003,GTF,"Great Falls, MT: Great Falls International",Great Falls International Airport,Great Falls,MT,1.0
+12007,GTR,"Columbus, MS: Golden Triangle Regional",Golden Triangle Regional Airport,Columbus-Starkville-West Point,MS,0.75
+12016,GUM,"Guam, TT: Guam International",Guam International Airport,Agana,GU,0.6666666666666666
+12094,HDN,"Hayden, CO: Yampa Valley",Yampa Valley Airport (Yampa Valley Regional),Hayden,CO,0.7058823529411765
+12129,HIB,"Hibbing, MN: Range Regional",Range Regional Airport (Chisholm-Hibbing Airport),Hibbing,MN,0.676923076923077
+12156,HLN,"Helena, MT: Helena Regional",Helena Regional Airport,Helena,MT,1.0
+12173,HNL,"Honolulu, HI: Honolulu International",Honolulu International Airport,Honolulu,HI,1.0
+12177,HOB,"Hobbs, NM: Lea County Regional",Lea County Regional Airport,Hobbs,NM,1.0
+12191,HOU,"Houston, TX: William P Hobby",William P. Hobby Airport,Houston,TX,0.9824561403508771
+12197,HPN,"White Plains, NY: Westchester County",Westchester County Airport,White Plains,NY,1.0
+12206,HRL,"Harlingen/San Benito, TX: Valley International",Valley International Airport,Harlingen,TX,0.8253968253968254
+12217,HSV,"Huntsville, AL: Huntsville International-Carl T Jones Field",Huntsville International Airport,Huntsville,AL,0.8266666666666667
+12255,HYS,"Hays, KS: Hays Regional",Hays Regional Airport,Hays,KS,1.0
+12264,IAD,"Washington, DC: Washington Dulles International",Washington Dulles International Airport,Chantilly,VA,0.7466666666666667
+12265,IAG,"Niagara Falls, NY: Niagara Falls International",Niagara Falls International Airport,Niagara Falls,NY,1.0
+12266,IAH,"Houston, TX: George Bush Intercontinental/Houston",George Bush Intercontinental Airport,Houston,TX,0.9111111111111111
+12278,ICT,"Wichita, KS: Wichita Mid-Continent",Wichita Dwight D. Eisenhower National Airport (Wichita Mid-Continent Airport),Wichita,KS,0.6181818181818182
+12280,IDA,"Idaho Falls, ID: Idaho Falls Regional",Idaho Falls Regional Airport,Idaho Falls,ID,1.0
+12323,ILM,"Wilmington, NC: Wilmington International",Wilmington International Airport,Wilmington,NC,1.0
+12335,IMT,"Iron Mountain/Kingsfd, MI: Ford",Ford Airport,Iron Mountain/Kingsford,MI,0.96875
+12339,IND,"Indianapolis, IN: Indianapolis International",Indianapolis International Airport,Indianapolis,IN,1.0
+12343,INL,"International Falls, MN: Falls International",Falls International Airport,International Falls,MN,1.0
+12389,ISN,"Williston, ND: Sloulin Field International",Sloulin Field International Airport,Williston,ND,1.0
+12391,ISP,"Islip, NY: Long Island MacArthur",Long Island MacArthur Airport,Islip,NY,1.0
+12402,ITO,"Hilo, HI: Hilo International",Hilo International Airport,Hilo,HI,1.0
+12441,JAC,"Jackson, WY: Jackson Hole",Jackson Hole Airport,Jackson,WY,1.0
+12448,JAN,"Jackson/Vicksburg, MS: Jackson Medgar Wiley Evers International",Jackson-Evers International Airport,Jackson,MS,0.7294117647058823
+12451,JAX,"Jacksonville, FL: Jacksonville International",Jacksonville International Airport,Jacksonville,FL,1.0
+12478,JFK,"New York, NY: John F. Kennedy International",John F. Kennedy International Airport (New York International Airport),New York,NY,0.7906976744186046
+12511,JLN,"Joplin, MO: Joplin Regional",Joplin Regional Airport,Joplin,MO,1.0
+12519,JMS,"Jamestown, ND: Jamestown Regional",Jamestown Regional Airport,Jamestown,ND,1.0
+12523,JNU,"Juneau, AK: Juneau International",Juneau International Airport,Juneau,AK,1.0
+12758,KOA,"Kona, HI: Kona International Airport at Keahole",Kona International Airport at Keahole,Kailua/Kona,HI,0.8985507246376812
+12819,KTN,"Ketchikan, AK: Ketchikan International",Ketchikan International Airport,Ketchikan,AK,1.0
+12884,LAN,"Lansing, MI: Capital Region International",Capital Region International Airport ( Lansing Capital City),Lansing,MI,0.7191011235955056
+12888,LAR,"Laramie, WY: Laramie Regional",Laramie Regional Airport,Laramie,WY,1.0
+12889,LAS,"Las Vegas, NV: McCarran International",McCarran International Airport,Las Vegas,NV,1.0
+12891,LAW,"Lawton/Fort Sill, OK: Lawton-Fort Sill Regional",Lawton-Fort Sill Regional Airport,Lawton,OK,0.8648648648648649
+12892,LAX,"Los Angeles, CA: Los Angeles International",Los Angeles International Airport,Los Angeles,CA,1.0
+12896,LBB,"Lubbock, TX: Lubbock Preston Smith International",Lubbock Preston Smith International Airport,Lubbock,TX,1.0
+12898,LBE,"Latrobe, PA: Arnold Palmer Regional",Arnold Palmer Regional Airport,Latrobe,PA,1.0
+12915,LCH,"Lake Charles, LA: Lake Charles Regional",Lake Charles Regional Airport,Lake Charles,LA,1.0
+12945,LEX,"Lexington, KY: Blue Grass",Blue Grass Airport,Lexington,KY,1.0
+12951,LFT,"Lafayette, LA: Lafayette Regional",Lafayette Regional Airport,Lafayette,LA,1.0
+12953,LGA,"New York, NY: LaGuardia",LaGuardia Airport (Marine Air Terminal),New York,NY,0.6666666666666666
+12954,LGB,"Long Beach, CA: Long Beach Airport",Long Beach Airport (Daugherty Field),Long Beach,CA,0.7878787878787878
+12982,LIH,"Lihue, HI: Lihue Airport",Lihue Airport,Lihue,HI,1.0
+12992,LIT,"Little Rock, AR: Bill and Hillary Clinton Nat Adams Field",Bill and Hillary Clinton National Airport (Adams Field),Little Rock,AR,0.918918918918919
+13029,LNK,"Lincoln, NE: Lincoln Airport",Lincoln Airport (Lincoln Municipal),Lincoln,NE,0.6557377049180327
+13061,LRD,"Laredo, TX: Laredo International",Laredo International Airport,Laredo,TX,1.0
+13076,LSE,"La Crosse, WI: La Crosse Municipal",La Crosse Regional Airport,La Crosse,WI,0.8064516129032258
+13127,LWS,"Lewiston, ID: Lewiston Nez Perce County",Lewiston-Nez Perce County Airport,Lewiston,ID,1.0
+13158,MAF,"Midland/Odessa, TX: Midland International",Midland International Airport,Midland,TX,0.8771929824561403
+13184,MBS,"Saginaw/Bay City/Midland, MI: MBS International",MBS International Airport,Saginaw,MI,0.711864406779661
+13198,MCI,"Kansas City, MO: Kansas City International",Kansas City International Airport,Kansas City,MO,1.0
+13204,MCO,"Orlando, FL: Orlando International",Orlando International Airport,Orlando,FL,1.0
+13230,MDT,"Harrisburg, PA: Harrisburg International",Harrisburg International Airport,Harrisburg,PA,1.0
+13232,MDW,"Chicago, IL: Chicago Midway International",Chicago Midway International Airport,Chicago,IL,1.0
+13241,MEI,"Meridian, MS: Key Field",Meridian Regional Airport,Meridian,MS,0.6976744186046512
+13244,MEM,"Memphis, TN: Memphis International",Memphis International Airport,Memphis,TN,1.0
+13256,MFE,"Mission/McAllen/Edinburg, TX: McAllen Miller International",McAllen-Miller International Airport (McAllen Miller International),McAllen,TX,0.6153846153846154
+13264,MFR,"Medford, OR: Rogue Valley International - Medford",Rogue Valley International Airport,Medford,OR,0.8571428571428571
+13277,MGM,"Montgomery, AL: Montgomery Regional",Montgomery Regional Airport,Montgomery,AL,1.0
+13290,MHK,"Manhattan/Ft. Riley, KS: Manhattan Regional",Manhattan Regional Airport,Manhattan,KS,0.8484848484848485
+13296,MHT,"Manchester, NH: Manchester-Boston Regional",Manchester-Boston Regional Airport,Manchester,NH,1.0
+13303,MIA,"Miami, FL: Miami International",Miami International Airport,Miami,FL,1.0
+13342,MKE,"Milwaukee, WI: General Mitchell International",General Mitchell International Airport,Milwaukee,WI,1.0
+13344,MKG,"Muskegon, MI: Muskegon County",Muskegon County Airport,Muskegon,MI,1.0
+13360,MLB,"Melbourne, FL: Melbourne International",Melbourne International Airport,Melbourne,FL,1.0
+13367,MLI,"Moline, IL: Quad City International",Quad City International Airport,Moline,IL,1.0
+13377,MLU,"Monroe, LA: Monroe Regional",Monroe Regional Airport,Monroe,LA,1.0
+13422,MOB,"Mobile, AL: Mobile Regional",Mobile Regional Airport,Mobile,AL,1.0
+13433,MOT,"Minot, ND: Minot International",Minot International Airport,Minot,ND,1.0
+13459,MQT,"Marquette, MI: Sawyer International",Sawyer International Airport,Marquette,MI,1.0
+13476,MRY,"Monterey, CA: Monterey Regional",Monterey Regional Airport (Monterey Peninsula Airport),Monterey,CA,0.6933333333333334
+13485,MSN,"Madison, WI: Dane County Regional-Truax Field",Dane County Regional Airport,Madison,WI,0.9032258064516129
+13486,MSO,"Missoula, MT: Missoula International",Missoula International Airport,Missoula,MT,1.0
+13487,MSP,"Minneapolis, MN: Minneapolis-St Paul International",Minneapolis-Saint Paul International Airport,Minneapolis,MN,0.9647058823529412
+13495,MSY,"New Orleans, LA: Louis Armstrong New Orleans International",Louis Armstrong New Orleans International Airport,New Orleans,LA,1.0
+13502,MTJ,"Montrose/Delta, CO: Montrose Regional",Montrose Regional Airport,Montrose,CO,0.896551724137931
+13541,MVY,"Martha's Vineyard, MA: Martha's Vineyard Airport",Martha's Vineyard Airport,Marthas Vineyard,MA,0.9873417721518988
+13577,MYR,"Myrtle Beach, SC: Myrtle Beach International",Myrtle Beach International Airport,Myrtle Beach,SC,1.0
+13795,OAJ,"Jacksonville/Camp Lejeune, NC: Albert J Ellis",Albert J. Ellis Airport,Jacksonville,NC,0.8205128205128205
+13796,OAK,"Oakland, CA: Metropolitan Oakland International",Oakland International Airport,Oakland,CA,0.7936507936507936
+13830,OGG,"Kahului, HI: Kahului Airport",Kahului Airport,Kahului,HI,1.0
+13851,OKC,"Oklahoma City, OK: Will Rogers World",Will Rogers World Airport,Oklahoma City,OK,1.0
+13871,OMA,"Omaha, NE: Eppley Airfield",Eppley Airfield,Omaha,NE,1.0
+13873,OME,"Nome, AK: Nome Airport",Nome Airport,Nome,AK,1.0
+13891,ONT,"Ontario, CA: Ontario International",Ontario International Airport,Ontario,CA,1.0
+13930,ORD,"Chicago, IL: Chicago O'Hare International",Chicago O'Hare International Airport,Chicago,IL,1.0
+13931,ORF,"Norfolk, VA: Norfolk International",Norfolk International Airport,Norfolk,VA,1.0
+13933,ORH,"Worcester, MA: Worcester Regional",Worcester Regional Airport,Worcester,MA,1.0
+13964,OTH,"North Bend/Coos Bay, OR: Southwest Oregon Regional",Southwest Oregon Regional Airport (North Bend Municipal),North Bend,OR,0.6857142857142857
+13970,OTZ,"Kotzebue, AK: Ralph Wien Memorial",Ralph Wien Memorial Airport,Kotzebue,AK,1.0
+14006,PAH,"Paducah, KY: Barkley Regional",Barkley Regional Airport,Paducah,KY,1.0
+14025,PBG,"Plattsburgh, NY: Plattsburgh International",Plattsburgh International Airport,Plattsburgh,NY,1.0
+14027,PBI,"West Palm Beach/Palm Beach, FL: Palm Beach International",Palm Beach International Airport,West Palm Beach,FL,0.8674698795180723
+14057,PDX,"Portland, OR: Portland International",Portland International Airport,Portland,OR,1.0
+14098,PHF,"Newport News/Williamsburg, VA: Newport News/Williamsburg International",Newport News/Williamsburg International Airport,Newport News,VA,0.8807339449541285
+14100,PHL,"Philadelphia, PA: Philadelphia International",Philadelphia International Airport,Philadelphia,PA,1.0
+14107,PHX,"Phoenix, AZ: Phoenix Sky Harbor International",Phoenix Sky Harbor International Airport,Phoenix,AZ,1.0
+14108,PIA,"Peoria, IL: General Downing - Peoria International",General Wayne A. Downing Peoria International Airport,Peoria,IL,0.8764044943820225
+14109,PIB,"Hattiesburg/Laurel, MS: Hattiesburg-Laurel Regional",Hattiesburg-Laurel Regional Airport,Hattiesburg-Laurel,MS,1.0
+14113,PIH,"Pocatello, ID: Pocatello Regional",Pocatello Regional Airport,Pocatello,ID,1.0
+14122,PIT,"Pittsburgh, PA: Pittsburgh International",Pittsburgh International Airport,Pittsburgh,PA,1.0
+14150,PLN,"Pellston, MI: Pellston Regional Airport of Emmet County",Pellston Regional Airport of Emmet County,Pellston,MI,1.0
+14193,PNS,"Pensacola, FL: Pensacola Gulf Coast Regional",Pensacola International Airport (Pensacola Gulf Coast Regional Airport),Pensacola,FL,0.8041237113402062
+14222,PPG,"Pago Pago, TT: Pago Pago International",Pago Pago International Airport (Tafuna Airport),Pago Pago,AS,0.782608695652174
+14252,PSC,"Pasco/Kennewick/Richland, WA: Tri Cities",Tri-Cities Airport,Pasco,WA,0.6885245901639344
+14254,PSE,"Ponce, PR: Mercedita",Mercedita Airport,Ponce,PR,1.0
+14256,PSG,"Petersburg, AK: Petersburg James A Johnson",Petersburg James A. Johnson Airport,Petersburg,AK,0.9882352941176471
+14262,PSP,"Palm Springs, CA: Palm Springs International",Palm Springs International Airport,Palm Springs,CA,1.0
+14307,PVD,"Providence, RI: Theodore Francis Green State",Theodore Francis Green State Airport,Providence,RI,1.0
+14321,PWM,"Portland, ME: Portland International Jetport",Portland International Jetport,Portland,ME,1.0
+14457,RAP,"Rapid City, SD: Rapid City Regional",Rapid City Regional Airport,Rapid City,SD,1.0
+14487,RDD,"Redding, CA: Redding Municipal",Redding Municipal Airport,Redding,CA,1.0
+14489,RDM,"Bend/Redmond, OR: Roberts Field",Redmond Municipal Airport (Roberts Field),Redmond,OR,0.5970149253731343
+14492,RDU,"Raleigh/Durham, NC: Raleigh-Durham International",Raleigh-Durham International Airport,Raleigh,NC,0.9014084507042254
+14520,RHI,"Rhinelander, WI: Rhinelander/Oneida County",Rhinelander-Oneida County Airport,Rhinelander,WI,1.0
+14524,RIC,"Richmond, VA: Richmond International",Richmond International Airport,Richmond,VA,1.0
+14543,RKS,"Rock Springs, WY: Rock Springs Sweetwater County",Rock Springs-Sweetwater County Airport,Rock Springs,WY,1.0
+14570,RNO,"Reno, NV: Reno/Tahoe International",Reno/Tahoe International Airport,Reno,NV,1.0
+14574,ROA,"Roanoke, VA: Roanoke Regional/Woodrum Field",Roanoke Regional Airport (Woodrum Field),Roanoke,VA,0.9411764705882353
+14576,ROC,"Rochester, NY: Greater Rochester International",Greater Rochester International Airport,Rochester,NY,1.0
+14588,ROW,"Roswell, NM: Roswell International Air Center",Roswell International Air Center,Roswell,NM,1.0
+14633,RST,"Rochester, MN: Rochester International",Rochester International Airport,Rochester,MN,1.0
+14635,RSW,"Fort Myers, FL: Southwest Florida International",Southwest Florida International Airport,Ft. Myers,FL,0.96
+14674,SAF,"Santa Fe, NM: Santa Fe Municipal",Santa Fe Municipal Airport,Santa Fe,NM,1.0
+14679,SAN,"San Diego, CA: San Diego International",San Diego International Airport (Lindbergh Field),San Diego,CA,0.8055555555555556
+14683,SAT,"San Antonio, TX: San Antonio International",San Antonio International Airport,San Antonio,TX,1.0
+14685,SAV,"Savannah, GA: Savannah/Hilton Head International",Savannah/Hilton Head International Airport,Savannah,GA,1.0
+14689,SBA,"Santa Barbara, CA: Santa Barbara Municipal",Santa Barbara Municipal Airport (Santa Barbara Airport),Santa Barbara,CA,0.8235294117647058
+14696,SBN,"South Bend, IN: South Bend Airport",South Bend International Airport (South Bend Regional),South Bend,IN,0.6933333333333334
+14698,SBP,"San Luis Obispo, CA: San Luis County Regional",San Luis Obispo County Regional Airport (McChesney Field),San Luis Obispo,CA,0.7920792079207921
+14709,SCC,"Deadhorse, AK: Deadhorse Airport",Deadhorse Airport (Prudhoe Bay Airport),Deadhorse,AK,0.75
+14711,SCE,"State College, PA: University Park",University Park Airport,State College,PA,1.0
+14730,SDF,"Louisville, KY: Louisville International-Standiford Field",Louisville International Airport (Standiford Field),Louisville,KY,0.9545454545454546
+14747,SEA,"Seattle, WA: Seattle/Tacoma International",Seattle-Tacoma International Airport,Seattle,WA,1.0
+14771,SFO,"San Francisco, CA: San Francisco International",San Francisco International Airport,San Francisco,CA,1.0
+14783,SGF,"Springfield, MO: Springfield-Branson National",Springfield-Branson National Airport,Springfield,MO,1.0
+14794,SGU,"St. George, UT: St George Municipal",St. George Regional Airport,St George,UT,0.78125
+14814,SHV,"Shreveport, LA: Shreveport Regional",Shreveport Regional Airport,Shreveport,LA,1.0
+14828,SIT,"Sitka, AK: Sitka Rocky Gutierrez",Sitka Rocky Gutierrez Airport,Sitka,AK,1.0
+14831,SJC,"San Jose, CA: Norman Y. Mineta San Jose International",Norman Y. Mineta San José International Airport,San Jose,CA,0.9772727272727273
+14842,SJT,"San Angelo, TX: San Angelo Regional/Mathis Field",San Angelo Regional Airport (Mathis Field),San Angelo,TX,0.9487179487179487
+14843,SJU,"San Juan, PR: Luis Munoz Marin International",Luis Muñoz Marín International Airport,San Juan,PR,0.9428571428571428
+14869,SLC,"Salt Lake City, UT: Salt Lake City International",Salt Lake City International Airport,Salt Lake City,UT,1.0
+14893,SMF,"Sacramento, CA: Sacramento International",Sacramento International Airport,Sacramento,CA,1.0
+14905,SMX,"Santa Maria, CA: Santa Maria Public/Capt. G. Allan Hancock Field",Santa Maria Public Airport (Capt G. Allan Hancock Field),Santa Maria,CA,0.957983193277311
+14908,SNA,"Santa Ana, CA: John Wayne Airport-Orange County",John Wayne Airport (Orange County Airport),Santa Ana,CA,0.9397590361445783
+14952,SPI,"Springfield, IL: Abraham Lincoln Capital",Abraham Lincoln Capital Airport,Springfield,IL,1.0
+14960,SPS,"Wichita Falls, TX: Sheppard AFB/Wichita Falls Municipal",Wichita Falls Municipal Airport/Sheppard AFB,Wichita Falls,TX,0.7567567567567568
+14986,SRQ,"Sarasota/Bradenton, FL: Sarasota/Bradenton International",Sarasota-Bradenton International Airport,Sarasota,FL,0.8809523809523809
+15016,STL,"St. Louis, MO: Lambert-St. Louis International",St. Louis International Airport at Lambert Field,St Louis,MO,0.7272727272727273
+15024,STT,"Charlotte Amalie, VI: Cyril E King",Cyril E. King Airport,Charlotte Amalie,VI,0.9855072463768116
+15027,STX,"Christiansted, VI: Henry E. Rohlsen",Henry E. Rohlsen Airport,Christiansted,VI,1.0
+15041,SUN,"Sun Valley/Hailey/Ketchum, ID: Friedman Memorial",Friedman Memorial Airport,Hailey,ID,0.7532467532467533
+15048,SUX,"Sioux City, IA: Sioux Gateway/Col. Bud Day Field",Sioux Gateway Airport,Sioux City,IA,0.8169014084507042
+15070,SWF,"Newburgh/Poughkeepsie, NY: Stewart International",Stewart International Airport,Newburgh,NY,0.8
+15096,SYR,"Syracuse, NY: Syracuse Hancock International",Syracuse Hancock International Airport,Syracuse,NY,1.0
+15249,TLH,"Tallahassee, FL: Tallahassee Regional",Tallahassee International Airport,Tallahassee,FL,0.8923076923076924
+15295,TOL,"Toledo, OH: Toledo Express",Toledo Express Airport,Toledo,OH,1.0
+15304,TPA,"Tampa, FL: Tampa International",Tampa International Airport,Tampa,FL,1.0
+15323,TRI,"Bristol/Johnson City/Kingsport, TN: Tri-Cities Regional TN/VA",Tri-Cities Regional Airport,Bristol,TN,0.6506024096385542
+15356,TTN,"Trenton, NJ: Trenton Mercer",Trenton Mercer Airport,Trenton,NJ,1.0
+15370,TUL,"Tulsa, OK: Tulsa International",Tulsa International Airport,Tulsa,OK,1.0
+15376,TUS,"Tucson, AZ: Tucson International",Tucson International Airport,Tucson,AZ,1.0
+15380,TVC,"Traverse City, MI: Cherry Capital",Cherry Capital Airport,Traverse City,MI,1.0
+15389,TWF,"Twin Falls, ID: Joslin Field - Magic Valley Regional",Magic Valley Regional Airport (Joslin Field),Twin Falls,ID,0.7529411764705882
+15401,TXK,"Texarkana, AR: Texarkana Regional-Webb Field",Texarkana Regional Airport (Webb Field),Texarkana,AR,0.9428571428571428
+15411,TYR,"Tyler, TX: Tyler Pounds Regional",Tyler Pounds Regional Airport,Tyler,TX,1.0
+15412,TYS,"Knoxville, TN: McGhee Tyson",McGhee Tyson Airport,Knoxville,TN,1.0
+15497,UST,"St. Augustine, FL: Northeast Florida Regional",Northeast Florida Regional Airport (St. Augustine Airport),St. Augustine,FL,0.8163265306122449
+15607,VLD,"Valdosta, GA: Valdosta Regional",Valdosta Regional Airport,Valdosta,GA,1.0
+15624,VPS,"Valparaiso, FL: Northwest Florida Regional",Destin-Fort Walton Beach Airport/Eglin AFB,Valparaiso,FL,0.5681818181818182
+15841,WRG,"Wrangell, AK: Wrangell Airport",Wrangell Airport,Wrangell,AK,1.0
+15919,XNA,"Fayetteville, AR: Northwest Arkansas Regional",Northwest Arkansas Regional Airport,Fayetteville/Springdale/Rogers,AR,0.8163265306122449
+15991,YAK,"Yakutat, AK: Yakutat Airport",Yakutat Airport,Yakutat,AK,1.0
+16218,YUM,"Yuma, AZ: Yuma MCAS/Yuma International",Yuma International Airport,Yuma,AZ,0.7916666666666666

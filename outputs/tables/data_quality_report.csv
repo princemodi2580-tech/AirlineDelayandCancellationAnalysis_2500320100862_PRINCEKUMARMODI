@@ -1,0 +1,13 @@
+Quality Check / Anomaly,Record Count,Resolution & Verification
+Raw Scheduled Flight Records,5819079,100% preserved in cleaned dataset (0 rows dropped)
+Duplicate Natural Schedule Keys,0,Verified 0 duplicate flight records
+October 2015 Numeric DOT Airport IDs,486165,"486,165 rows mapped 307/307 to IATA codes (0 remaining)"
+Cancelled Flights (No Dep/Arr Times),86153,Excluded from operated delay denominator; included in cancel rate
+"Cancelled Flights (Gate Return, No Arr)",3731,Flagged as Cancelled; excluded from operated arrival delay
+Diverted Flights (Missing Arr Delay),15187,Flagged as Diverted; tracked separately from Operated flights
+Negative Arrival Delays (Early Arrivals),3500899,Preserved for BTS net mean; paired with DOT >=15m delay flag
+Negative Departure Delays (Early Dep.),3277948,Preserved for BTS net mean; min = -82 min
+Overnight Operated Flights (Cross-Midnight),230857,Normalized via +1440 min wraparound (0 negative clock spans)
+Midnight '2400' Timestamp Edge Cases,2971,Normalized '2400' -> 1440 min / hour 0
+Missing Tail Numbers,14721,Imputed as 'UNKNOWN' (primarily pre-gate cancellations)
+Unmatched Airport Dimension Keys,0,100% referential integrity across 322 airports

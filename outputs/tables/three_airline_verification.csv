@@ -1,0 +1,4 @@
+airline_code,raw_flights,raw_cancelled,manual_mean_arr_delay,raw_avg_arr_delay,raw_avg_dep_delay,clean_flights,clean_cancelled,clean_avg_arr_delay,clean_avg_dep_delay,cancellation_rate_pct,dot_delay_rate_pct,arr_delay_diff
+AA,725984,10919.0,3.451372,3.451372,8.900856,725984,10919.0,3.451372,8.826106,1.504,18.2736,0.0
+DL,875881,3824.0,0.186754,0.186754,7.369254,875881,3824.0,0.186754,7.3133,0.4366,13.5616,0.0
+UA,515723,6573.0,5.431594,5.431594,14.435441,515723,6573.0,5.431594,14.333056,1.2745,20.6242,0.0

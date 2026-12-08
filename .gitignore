@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# Large raw/processed binary artifacts (>50MB) generated dynamically by ETL
+data/raw/flights.parquet
+data/processed/flights_clean.parquet
+data/processed/airline_delays.duckdb
+outputs/ppt/slide_previews/
+outputs/pdf/page_previews/
+
+data/raw/2015_flights.parquet

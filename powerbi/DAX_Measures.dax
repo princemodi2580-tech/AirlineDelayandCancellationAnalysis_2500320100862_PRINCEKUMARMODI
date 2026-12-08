@@ -1,0 +1,111 @@
+// ============================================================================
+// Project 17: Airline Delay and Cancellation Analysis
+// Power BI DAX Measures Library (Star Schema: fact_flights + 4 Dimensions)
+// ============================================================================
+
+// --- 1. Volume & Flight Status KPIs ---
+Total Scheduled Flights = COUNTROWS(fact_flights)
+
+Operated Flights =
+CALCULATE(
+    COUNTROWS(fact_flights),
+    fact_flights[operated_flag] = 1
+)
+
+Cancelled Flights = SUM(fact_flights[cancelled])
+
+Diverted Flights = SUM(fact_flights[diverted])
+
+Delayed Flights (15+ Min) = SUM(fact_flights[is_arr_delayed_15])
+
+Early Arrivals (<0 Min) = SUM(fact_flights[is_early_arrival])
+
+Overnight Flights =
+CALCULATE(
+    COUNTROWS(fact_flights),
+    fact_flights[is_overnight_actual] = 1
+)
+
+// --- 2. Rate & Ratio KPIs ---
+Cancellation Rate % =
+DIVIDE([Cancelled Flights], [Total Scheduled Flights], 0)
+
+DOT Delay Rate % (15+ Min) =
+DIVIDE([Delayed Flights (15+ Min)], [Operated Flights], 0)
+
+On-Time Performance % =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(fact_flights),
+        fact_flights[operated_flag] = 1,
+        fact_flights[arrival_delay] < 15
+    ),
+    [Operated Flights],
+    0
+)
+
+Early Arrival Share % =
+DIVIDE([Early Arrivals (<0 Min)], [Operated Flights], 0)
+
+// --- 3. Delay Severity KPIs ---
+Avg Arrival Delay (Net Min) =
+CALCULATE(
+    AVERAGE(fact_flights[arrival_delay]),
+    fact_flights[operated_flag] = 1
+)
+
+Avg Departure Delay (Net Min) =
+CALCULATE(
+    AVERAGE(fact_flights[departure_delay]),
+    fact_flights[operated_flag] = 1
+)
+
+Avg Delay When Delayed (15+ Min) =
+CALCULATE(
+    AVERAGE(fact_flights[arrival_delay]),
+    fact_flights[is_arr_delayed_15] = 1
+)
+
+// --- 4. Delay Attribution Share KPIs ---
+Total Attributed Delay Minutes =
+SUM(fact_flights[late_aircraft_delay])
+    + SUM(fact_flights[airline_delay])
+    + SUM(fact_flights[air_system_delay])
+    + SUM(fact_flights[weather_delay])
+    + SUM(fact_flights[security_delay])
+
+Late Aircraft Delay Share % =
+DIVIDE(SUM(fact_flights[late_aircraft_delay]), [Total Attributed Delay Minutes], 0)
+
+Carrier Delay Share % =
+DIVIDE(SUM(fact_flights[airline_delay]), [Total Attributed Delay Minutes], 0)
+
+NAS Delay Share % =
+DIVIDE(SUM(fact_flights[air_system_delay]), [Total Attributed Delay Minutes], 0)
+
+Weather Delay Share % =
+DIVIDE(SUM(fact_flights[weather_delay]), [Total Attributed Delay Minutes], 0)
+
+// --- 5. Route Ranking & Statistical Guardrail ---
+Route Avg Arrival Delay (Min 1K Flights) =
+IF(
+    [Total Scheduled Flights] >= 1000,
+    [Avg Arrival Delay (Net Min)],
+    BLANK()
+)
+
+Route Delay Rank =
+IF(
+    [Total Scheduled Flights] >= 1000,
+    RANKX(
+        FILTER(
+            ALLSELECTED(fact_flights[route_code]),
+            CALCULATE([Total Scheduled Flights]) >= 1000
+        ),
+        [Avg Arrival Delay (Net Min)],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)

@@ -1,0 +1,8 @@
+delay_bucket,flight_count,share_pct
+Early (<0 min),3500899,60.16
+On-Time (0-14 min),1149670,19.76
+Minor (15-29 min),412835,7.09
+Severe (60+ min),325591,5.6
+Moderate (30-59 min),325013,5.59
+Cancelled,89884,1.54
+Diverted,15187,0.26
