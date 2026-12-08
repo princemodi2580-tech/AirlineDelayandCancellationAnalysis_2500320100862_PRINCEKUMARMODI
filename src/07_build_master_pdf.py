@@ -172,8 +172,8 @@ def main() -> None:
   }}
   .cover-repo-top {{
     background: rgba(15,23,42,0.68); border: 1px solid #38BDF8; border-radius: 8px;
-    padding: 8px 13px; margin-bottom: 16px; font-size: 8.5pt; color: #E2E8F0;
-    word-break: break-all;
+    padding: 8px 12px; margin-bottom: 16px; font-size: 7.4pt; color: #E2E8F0;
+    white-space: nowrap;
   }}
   .cover-repo-top a {{ color: #7DD3FC; text-decoration: none; font-weight: 700; }}
   .cover h1 {{ font-size: 28pt; line-height: 1.15; margin: 0 0 12px 0; font-weight: 800; }}
