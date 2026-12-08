@@ -242,6 +242,7 @@ def main() -> None:
   </div>
 
   <div class="meta-box">
+    <b>GitHub Repository:</b> <a href="https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI" style="color: #7DD3FC; text-decoration: none;">https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI</a><br/>
     <b>Data Source:</b> Official US Department of Transportation — Bureau of Transportation Statistics (BTS) 2015 On-Time Performance.<br/>
     <b>Tech Stack:</b> Python 3.11 (DuckDB, Pandas, Matplotlib, Seaborn, Plotly, Pytest) &bull; Oracle SQL 19c/21c DDL &amp; Views &bull; Power BI Semantic Layer (DAX, Power Query M, JSON Theme) &bull; Interactive HTML/JS Dashboard.<br/>
     <b>Master Document Scope:</b> Problem Statement &amp; KPI Definitions, Star-Schema ER Architecture, Python Cleaning &amp; Data-Quality Report, Executed SQL &amp; Pytest Outputs, Complete Visual Analytics, and Operational Recommendations.
@@ -507,6 +508,7 @@ FROM (
       ("Airline, Airport, Monthly KPIs & Top 5 Worst Routes", "All 14 airlines, 322 airports, 12 months, Top 5 routes >= 1K flts", "COMPLETE"),
       ("Interactive BI Dashboard & Power BI Blueprint", "outputs/dashboard/index.html + powerbi/*.dax/.m/.json", "COMPLETE"),
       ("Executive PPTX & Master PDF (< 20 Pages)", "14-slide PPTX + 13-page Master Report PDF with Outputs", "COMPLETE"),
+      ("GitHub Repository (Branch: main)", "https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI", "COMPLETE"),
   ], columns=["Deliverable / Acceptance Criterion", "Repository Artifact", "Status"]), highlight_col="Status")}
 </div>
 

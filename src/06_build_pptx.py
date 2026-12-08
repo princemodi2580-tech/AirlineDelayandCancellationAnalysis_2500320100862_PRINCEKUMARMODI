@@ -281,6 +281,32 @@ def main() -> None:
         p_s.font.size = Pt(10.5)
         p_s.font.color.rgb = RGBColor(226, 232, 240)
 
+    repo_url = "https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI"
+    repo_pill = s1.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.9), Inches(6.58), Inches(11.6), Inches(0.46))
+    repo_pill.fill.solid()
+    repo_pill.fill.fore_color.rgb = RGBColor(224, 242, 254)
+    repo_pill.line.color.rgb = C_SKY
+    repo_pill.line.width = Pt(1)
+    repo_pill.adjustments[0] = 0.2
+    repo_tf = repo_pill.text_frame
+    repo_tf.word_wrap = True
+    repo_tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    rp = repo_tf.paragraphs[0]
+    rp.alignment = PP_ALIGN.CENTER
+    r_lbl = rp.add_run()
+    r_lbl.text = "GitHub Repository:  "
+    r_lbl.font.name = "Segoe UI"
+    r_lbl.font.size = Pt(10.5)
+    r_lbl.font.bold = True
+    r_lbl.font.color.rgb = C_NAVY
+    r_lnk = rp.add_run()
+    r_lnk.text = repo_url
+    r_lnk.font.name = "Segoe UI"
+    r_lnk.font.size = Pt(10.5)
+    r_lnk.font.bold = True
+    r_lnk.font.color.rgb = C_COBALT
+    r_lnk.hyperlink.address = repo_url
+
     # -------------------------------------------------------------------------
     # Slide 2: Problem Statement & KPI Definitions
     # -------------------------------------------------------------------------
@@ -504,12 +530,13 @@ def main() -> None:
         ["Top 5 Worst Routes & Monthly/Airport/Airline KPIs", "DCA-JFK, ORD-COS, DFW-TYS, RDU-LGA, SBN-ORD", "COMPLETE (VERIFIED)"],
         ["Data-Quality Report & Insights Summary", "outputs/tables/data_quality_report.json & .csv", "COMPLETE (VERIFIED)"],
         ["Interactive Dashboard & Power BI Blueprint", "outputs/dashboard/index.html + powerbi/*.dax/.m/.json", "COMPLETE (VERIFIED)"],
-        ["Executive PPTX & Master Output PDF (<20 Pages)", "14-slide PPTX + concise Master PDF with outputs", "COMPLETE (VERIFIED)"],
+        ["Executive PPTX & Master Output PDF (<20 Pages)", "14-slide PPTX + 13-page Master PDF with Outputs", "COMPLETE (VERIFIED)"],
+        ["GitHub Repository (Branch: main)", "github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI", "PUBLISHED (VERIFIED)"],
     ]
     add_table_styled(
-        s14, 0.5, 1.15, 12.33, 5.75,
+        s14, 0.5, 1.12, 12.33, 5.82,
         ["Project 17 Deliverable / Criterion", "Artifact Location & Proof", "Verification Status"],
-        deliv_rows, font_size=10, col_widths=[4.3, 5.73, 2.3]
+        deliv_rows, font_size=9.5, col_widths=[4.1, 5.93, 2.3]
     )
 
     out_pptx = PPT_DIR / "Project17_Airline_Delay_Cancellation_Analysis.pptx"

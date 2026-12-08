@@ -112,6 +112,7 @@ python src/07_build_master_pdf.py
 
 ## 6. Key Deliverables
 
+- **GitHub Repository:** [princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI](https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI)
 - **Master Report PDF (< 20 Pages):** [`outputs/pdf/Project17_Airline_Delay_Cancellation_Master_Report.pdf`](outputs/pdf/Project17_Airline_Delay_Cancellation_Master_Report.pdf) (13 pages with embedded outputs, SQL/pytest logs, and visuals)
 - **Executive Presentation (.pptx):** [`outputs/ppt/Project17_Airline_Delay_Cancellation_Analysis.pptx`](outputs/ppt/Project17_Airline_Delay_Cancellation_Analysis.pptx) (14 slides)
 - **Interactive BI Dashboard:** [`outputs/dashboard/index.html`](outputs/dashboard/index.html)
