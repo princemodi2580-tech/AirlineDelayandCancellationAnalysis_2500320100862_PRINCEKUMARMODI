@@ -168,8 +168,14 @@ def main() -> None:
   .cover-badge {{
     display: inline-block; background: rgba(0,168,232,0.22); border: 1px solid #38BDF8;
     color: #E0F2FE; padding: 5px 14px; border-radius: 999px; font-size: 9pt; font-weight: 700;
-    letter-spacing: 0.6px; margin-bottom: 18px;
+    letter-spacing: 0.6px; margin-bottom: 12px;
   }}
+  .cover-repo-top {{
+    background: rgba(15,23,42,0.68); border: 1px solid #38BDF8; border-radius: 8px;
+    padding: 8px 13px; margin-bottom: 16px; font-size: 8.5pt; color: #E2E8F0;
+    word-break: break-all;
+  }}
+  .cover-repo-top a {{ color: #7DD3FC; text-decoration: none; font-weight: 700; }}
   .cover h1 {{ font-size: 28pt; line-height: 1.15; margin: 0 0 12px 0; font-weight: 800; }}
   .cover .sub {{ font-size: 11.5pt; color: #CBD5E1; max-width: 92%; margin-bottom: 24px; }}
   .kpi-strip {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }}
@@ -225,6 +231,9 @@ def main() -> None:
 <!-- PAGE 1: COVER -->
 <div class="cover page-break">
   <div>
+    <div class="cover-repo-top">
+      <b>GitHub Repository:</b> <a href="https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI">https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI</a>
+    </div>
     <div class="cover-badge">PROJECT NO. 17 &bull; TRAVEL, TRANSPORT &amp; FOOD &bull; MASTER REPORT</div>
     <h1>Airline Delay &amp; Cancellation Analysis</h1>
     <div class="sub">
@@ -242,7 +251,6 @@ def main() -> None:
   </div>
 
   <div class="meta-box">
-    <b>GitHub Repository:</b> <a href="https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI" style="color: #7DD3FC; text-decoration: none;">https://github.com/princemodi2580-tech/AirlineDelayandCancellationAnalysis_2500320100862_PRINCEKUMARMODI</a><br/>
     <b>Data Source:</b> Official US Department of Transportation — Bureau of Transportation Statistics (BTS) 2015 On-Time Performance.<br/>
     <b>Tech Stack:</b> Python 3.11 (DuckDB, Pandas, Matplotlib, Seaborn, Plotly, Pytest) &bull; Oracle SQL 19c/21c DDL &amp; Views &bull; Power BI Semantic Layer (DAX, Power Query M, JSON Theme) &bull; Interactive HTML/JS Dashboard.<br/>
     <b>Master Document Scope:</b> Problem Statement &amp; KPI Definitions, Star-Schema ER Architecture, Python Cleaning &amp; Data-Quality Report, Executed SQL &amp; Pytest Outputs, Complete Visual Analytics, and Operational Recommendations.
